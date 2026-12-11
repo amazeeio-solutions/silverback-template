@@ -20,7 +20,7 @@ permissions:
 jobs:
   test:
     name: Test
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     steps:
       - name: Init check
         if: github.repository != 'amazeeio-solutions/silverback-template'
@@ -148,7 +148,7 @@ jobs:
 
   init_script:
     name: Init script
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     steps:
       - name: Checkout
         uses: actions/checkout@v4
@@ -201,7 +201,7 @@ jobs:
     if: >-
       startsWith(github.ref_name, 'test-all/') || startsWith(github.head_ref,
       'test-all/')
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     steps:
       - name: Checkout
         uses: actions/checkout@v4
